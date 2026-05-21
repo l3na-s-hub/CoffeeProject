@@ -1,0 +1,67 @@
+@font-face {
+    font-family: 'Karla';
+    src: url(../fonts/Karla-VariableFont_wght.ttf);
+    }
+body {
+    font-family: 'Karla';
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+a,
+a:visited,
+a:hover,
+a:active {
+    text-decoration: none;
+    color: inherit;
+}
+.cart{
+    width: 70%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.cart-info{
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    min-height: 50%;
+    max-height: 80%;
+    gap: 10px;
+    padding-left: 20px;
+    justify-content: space-between;
+}
+.cart-product-name{
+    font-size: 20px;
+}
+.cart-product-price{
+    font-size: 17px;
+}
+.cart-products{
+    max-height: 60%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.order{
+    text-transform: uppercase;
+    font-size: 17px;
+}
+.total{
+    margin-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}

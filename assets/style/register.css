@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+@font-face {
+    font-family: 'Karla';
+    src: url(../fonts/Karla-VariableFont_wght.ttf);
+    }
+body {
+    font-family: 'Karla';
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+.nav{
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    grid-gap: 120px;
+    font-size: 15px;
+}
+a,
+a:visited,
+a:hover,
+a:active {
+    text-decoration: none;
+    color: inherit;
+}
+header ul{
+    width: 900px;
+    display: flex;
+    justify-content: space-around;
+    grid-gap: 30px;
+    list-style-type:  none;
+}
+.logo{
+    width: 112px;
+    height: 24px;
+}
+.register{
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(5, 8, 39, 1);
+    background-image: url(../images/IMAGE\ \(2\).png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.register-section{
+    padding-top: 30px;
+    padding-bottom: 30px;
+    width: 1000px;
+    height: 50%;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-between;
+}
+form{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.register-place{
+    font-size: 18px;
+    color: #1d1f2e;
+    width: 400px;
+    height: 45px;
+    padding-left: 15px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+button{
+    background-color: rgba(5, 8, 39, 1);
+    width: 20%;
+    height: 15%;
+    color: white;
+    font-size: 15px;
+}
